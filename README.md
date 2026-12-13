@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A0507,100:6B0F1A&height=170&section=header&text=Ragini%20V%20S&fontSize=46&fontColor=F5E6E8&fontAlignY=38&desc=Computer%20%26%20Communication%20Engineering%20Undergraduate&descSize=16&descAlignY=60&descColor=D6B4B8" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=7F1D1D&height=170&section=header&text=Ragini%20V%20S&fontSize=50&fontColor=F5E6E8&animation=fadeIn&fontAlignY=38" alt="Ragini V S" width="100%" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2600&pause=4000&color=B91C1C&center=true&vCenter=true&width=480&height=36&lines=Declare+variables%2C+not+war.+%F0%9F%8C%B9" alt="Declare variables, not war. 🌹" />
 </div>
 
 <div align="center">
