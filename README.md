@@ -42,9 +42,9 @@ cybersecurity/   ai-safety/   ml-research/   web-dev/
       <br /><br />
       <strong>phantom</strong>
       <br /><br />
-      an attack surface intelligence &amp; vulnerability assessment platform built from raw python tcp sockets with scope allowlisting, service fingerprinting, nvd cve mapping, and contextual risk scoring.
+      an attack surface intelligence &amp; vulnerability assessment platform built from raw python tcp sockets with scope allowlisting, service fingerprinting, nvd cve caching, contextual risk scoring, cytoscape attack maps, and automated pdf dossiers.
       <br /><br />
-      <a href="https://github.com/inigar23/phantom"><sub>code</sub></a> <sub>· ongoing</sub>
+      <a href="https://github.com/inigar23/phantom"><sub>code</sub></a> <sub>· 36 tests · docker &amp; ci</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/inigar23/indoor-localization"><img src="./assets/card-localization.png" width="100%" alt="Indoor Localisation — 3D UWB anchor placement lab" /></a>
