@@ -100,6 +100,50 @@
       <code>Python</code> • <code>Trilateration</code> • <code>Coordinate Geometry</code> • <code>Position Estimation</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h4>VibeGuard</h4>
+        <img src="https://img.shields.io/badge/Python-7F1D1D?style=flat-square" />
+        <img src="https://img.shields.io/badge/AI%20Safety-5C1212?style=flat-square" />
+        <img src="https://img.shields.io/badge/In%20Progress-1C1917?style=flat-square" />
+      </div>
+      <br />
+      <strong>Overview</strong><br />
+      A local-first deterministic guardrails, MCP security proxy, and FinOps control plane for AI coding agents—built collaboratively at Intel IoT Club to enforce safety and cost limits without rewriting the agent.
+      <br /><br />
+      <strong>How It Works</strong>
+      <ul>
+        <li>Evaluates tool calls with a fail-closed YAML policy engine (<code>Allow</code>, <code>Detect</code>, <code>Hold</code>, <code>Block</code>), Bash/SQL AST inspection, and path canonicalization.</li>
+        <li>Runs a FastAPI + SQLite (WAL) daemon with two-phase token/USD budget reservations, loop circuit breakers, and SHA-256 single-use approval locks.</li>
+        <li>Streams live decisions over SSE to a Next.js operator dashboard and Discord approval bot with dual-boundary secret redaction.</li>
+        <li>Integrates ephemeral <code>--network=none</code> Docker sandboxing and automatic Git checkpoints for one-click rollback.</li>
+      </ul>
+      <strong>Technical Concepts</strong><br />
+      <code>Python</code> • <code>FastAPI</code> • <code>SQLite</code> • <code>Docker</code> • <code>Next.js</code> • <code>AI Agent Safety</code>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h4>EquiBreak (GHCI 27 Hackathon)</h4>
+        <img src="https://img.shields.io/badge/Python-7F1D1D?style=flat-square" />
+        <img src="https://img.shields.io/badge/GHCI%2027-5C1212?style=flat-square" />
+        <img src="https://img.shields.io/badge/In%20Progress-1C1917?style=flat-square" />
+      </div>
+      <br />
+      <strong>Overview</strong><br />
+      An adaptive AI stress-testing, red-teaming, and safety-patching platform built for the <strong>AnitaB.org India GHCI 27 Hackathon</strong> (<em>Break the Machine</em>) to evaluate high-stakes GenAI across healthcare, education, recruitment, and public welfare.
+      <br /><br />
+      <strong>How It Works</strong>
+      <ul>
+        <li><strong>Trickster</strong> generates intersectional demographic swaps, Hinglish/code-mixed prompts, and adversarial context manipulations (expanding to regional languages).</li>
+        <li><strong>Detective</strong> uses deterministic MCP verification tools for URL checks, math validation, and fact-checking.</li>
+        <li><strong>Detector</strong> runs paired trials across six metrics: DFR, ADR, FCR, SBR, Context Sensitivity, and Over-Refusal Rate.</li>
+        <li><strong>Mechanic</strong> synthesizes failure-driven safety prompt patches and re-runs failed tests for before-vs.-after scorecards.</li>
+      </ul>
+      <strong>Technical Concepts</strong><br />
+      <code>Python</code> • <code>FastAPI</code> • <code>MCP</code> • <code>React</code> • <code>AI Red-Teaming</code> • <code>LLM Evaluation</code>
+    </td>
+  </tr>
 </table>
 
 ---
