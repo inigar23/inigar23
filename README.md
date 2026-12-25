@@ -76,10 +76,23 @@ cybersecurity/   ai-safety/   ml-research/   web-dev/
       <sub>in progress · ghci 27 hackathon</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/inigar23/veilscan"><img src="./assets/card-veilscan.png" width="100%" alt="veilscan — forensic text steganography &amp; hidden-artifact scanner" /></a>
+      <br /><br />
+      <strong>veilscan</strong>
+      <br /><br />
+      a streaming forensic text steganography &amp; hidden-artifact scanner in go. detects zero-width smuggling, unicode tag prompt injections, trojan source bidi overrides (cve-2021-42574), whitespace stego &amp; homoglyphs—with emoji/indic context guards, sha-256 read-only evidence hashing, payload decoding, and json/sarif output.
+      <br /><br />
+      <a href="https://github.com/inigar23/veilscan"><sub>code</sub></a> <sub>· in progress · phase 0/7 · go</sub>
+    </td>
+    <td width="50%" valign="top">
+    </td>
+  </tr>
 </table>
 
 <p align="center">
-  <sub>✦ also building <a href="https://github.com/inigar23/veilscan">veilscan</a> (go text-forensics &amp; stego scanner) · gst/tds compliance copilot @ tensor club · ieee-format uwb paper in progress ✦</sub>
+  <sub>✦ also building a gst/tds compliance copilot @ tensor club · ieee-format uwb paper in progress ✦</sub>
 </p>
 
 <br />
