@@ -17,7 +17,7 @@
 ragini@amrita:~$ whoami
 > cce undergrad at amrita vishwa vidyapeetham (class of 2029), coimbatore.
 > i build security tooling, ai safety guardrails, and intelligent systems.
-> currently building vibeguard (intel iot club) & equibreak (ghci 27).
+> currently building veilscan (go), vibeguard (intel iot club) & equibreak (ghci 27).
 
 ragini@amrita:~$ ls ./work
 cybersecurity/   ai-safety/   ml-research/   web-dev/
@@ -79,7 +79,7 @@ cybersecurity/   ai-safety/   ml-research/   web-dev/
 </table>
 
 <p align="center">
-  <sub>✦ also building a gst/tds compliance copilot @ tensor club · ieee-format uwb paper in progress ✦</sub>
+  <sub>✦ also building <a href="https://github.com/inigar23/veilscan">veilscan</a> (go text-forensics &amp; stego scanner) · gst/tds compliance copilot @ tensor club · ieee-format uwb paper in progress ✦</sub>
 </p>
 
 <br />
