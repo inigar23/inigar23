@@ -17,7 +17,7 @@
 ragini@amrita:~$ whoami
 > cce undergrad at amrita vishwa vidyapeetham (class of 2029), coimbatore.
 > i build security tooling, ai safety guardrails, and intelligent systems.
-> currently building veilscan (go), vibeguard (intel iot club) & equibreak (ghci 27).
+> currently building auralaya (python), vibeguard (intel iot club) & equibreak (ghci 27).
 
 ragini@amrita:~$ ls ./work
 cybersecurity/   ai-safety/   ml-research/   web-dev/
@@ -78,13 +78,13 @@ cybersecurity/   ai-safety/   ml-research/   web-dev/
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/inigar23/veilscan"><img src="./assets/card-veilscan.png" width="100%" alt="veilscan — forensic text steganography &amp; hidden-artifact scanner" /></a>
+      <a href="https://github.com/inigar23/auralaya"><img src="./assets/card-auralaya.png" width="100%" alt="auralaya — carnatic raga analysis &amp; vocal production platform" /></a>
       <br /><br />
-      <strong>veilscan</strong>
+      <strong>auralaya</strong>
       <br /><br />
-      a streaming forensic text steganography &amp; hidden-artifact scanner in go. detects zero-width smuggling, unicode tag prompt injections, trojan source bidi overrides (cve-2021-42574), whitespace stego &amp; homoglyphs—with emoji/indic context guards, sha-256 read-only evidence hashing, payload decoding, and json/sarif output.
+      an intelligent music discovery, carnatic raga analysis, and vocal production platform. combines dsp pitch extraction, relative tonic-to-swara mapping, a curated raga knowledge graph, explainable similarity scoring, and multi-track vocal layering.
       <br /><br />
-      <a href="https://github.com/inigar23/veilscan"><sub>code</sub></a> <sub>· in progress · phase 0/7 · go</sub>
+      <a href="https://github.com/inigar23/auralaya"><sub>code</sub></a> <sub>· in progress · phase 0/12 · python</sub>
     </td>
     <td width="50%" valign="top">
     </td>
